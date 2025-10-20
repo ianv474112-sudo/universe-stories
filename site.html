@@ -1,4 +1,3 @@
-<!-- (todo o seu HTML permanece igual; abaixo está o arquivo completo atualizado) -->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -320,6 +319,7 @@ const downloadLinks = {
   "JJSploit": "https://workink.net/26ol/8fdcpsic"
 };
 
+
 // ================== ELEMENTOS ==================
 const grid = document.getElementById("gridContainer");
 const tabs = document.querySelectorAll(".tabs button");
@@ -387,7 +387,7 @@ searchInput.addEventListener("input",()=>{
 
 // ================== MODAL ==================
 closeModalBtn.addEventListener("click",()=>modal.classList.remove("open"));
-modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open");});
+modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove('open');});
 
 // ================== CANVAS DE NAVE ESPACIAL ==================
 const canvas = document.getElementById('spaceCanvas');
@@ -450,4 +450,3 @@ renderCardsAnimated("scripts");
 </script>
 </body>
 </html>
-
